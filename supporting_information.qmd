@@ -5,6 +5,30 @@ execute:
   echo: false
 
 bibliography: references_si.bib
+csl: ecology-letters.csl
+
+format:
+  pdf:
+    pdf-engine: pdflatex
+    keep-tex: false # for debug only
+    toc: false
+    linestretch: 2
+    number-sections: true
+    number-depth: 2
+    fig-pos: H
+    papersize: a4
+    include-in-header:
+      - tex/setup.tex
+    notebook-links: false
 ---
 
+\renewcommand{\theequation}{S\arabic{equation}}
+\setcounter{equation}{0}
+
 Test for appendix ref @may_will_1972. 
+
+A SI equation with a correct numbering @eq-pythagoras:
+
+$$
+c^2 = a^2 + b^2
+$$ {#eq-pythagoras}
