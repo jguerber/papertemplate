@@ -7,5 +7,14 @@ authors:
 bibliography: references.bib
 ---
 
+```{r setup-manuscript}
+#| cache: false
+
+here::i_am("index.qmd") # change the relative path according to your file structure
+devtools::load_all()
+```
+
+
+
 ## Section
 This is a simple placeholder for the manuscript's main document [@knuth84].
