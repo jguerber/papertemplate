@@ -18,3 +18,5 @@ devtools::load_all()
 
 ## Section
 This is a simple placeholder for the manuscript's main document [@knuth84].
+
+Generated with Quarto with `r r_version()`
