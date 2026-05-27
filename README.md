@@ -2,7 +2,7 @@
 
 Pdf output is to have a nicely formatted version, .docx is for sharing with normal people, and html output is more practical for copy/pasting (and allows to have some word count data even if using fancy LaTeX disables wordcount for pdf).
 
-The main manuscript is in `index.qmd`, supporting information in `supporting_information.qmd`. Cross-references do not work between the two but having two Quarto documents avoids dealing with [separate reference lists](https://www.andrewheiss.com/blog/2023/12/11/separate-bibliographies-quarto).
+The main manuscript is in `index.qmd`, supporting information in `supporting_information.qmd`. Cross-references do not work between the two but having two Quarto documents avoids dealing with [separate reference lists](https://www.andrewheiss.com/blog/2023/12/11/separate-bibliographies-quarto). By default, the SI does not inherit settings from `_quarto.yml`, but including it in the `notebooks` yml entry would do so.
 
 ## HTML
 
