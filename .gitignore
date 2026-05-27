@@ -1,1 +1,9 @@
 .quarto/
+/.quarto/
+**/*.quarto_ipynb
+build/
+*_files/
+site_libs/
+index.tex
+supporting_information.html
+supporting_information.pdf
