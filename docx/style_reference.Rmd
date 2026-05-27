@@ -1,0 +1,41 @@
+---
+title: "Document for the style reference"
+output:
+  word_document:
+    reference_docx: "style_reference_selected.docx"
+knit: (function(inputFile, encoding) {
+      outdir = file.path(dirname(inputFile), "build");
+      dir.create(outdir, showWarnings = F, recursive = T);
+      rmarkdown::render(inputFile, encoding = encoding, output_dir = outdir) 
+  })
+---
+
+```{r setup, include=FALSE}
+library(dplyr)
+library(knitr)
+```
+
+
+# Heading 1
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque congue mauris risus. In ullamcorper purus et mi pulvinar, id tincidunt ligula suscipit. Nulla sagittis augue nibh, eu fermentum massa sodales vel. Aenean vitae varius enim. Quisque cursus lobortis orci ut ullamcorper. Sed non mi feugiat, volutpat enim et, cursus dui. Quisque tincidunt neque sit amet facilisis eleifend. In nec ligula rutrum, efficitur nulla efficitur, commodo nisi. Aliquam in sem eleifend, porta elit pharetra, lobortis ligula. Aliquam et ipsum non ipsum posuere elementum. Nullam laoreet felis nec blandit mollis. Quisque eu posuere felis. Suspendisse quis congue elit, ut iaculis dui.
+
+## Heading 2
+
+Nunc vel placerat purus. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vivamus vel vulputate ante, quis dapibus diam. Donec ultricies eget lorem eu vehicula. Duis sit amet massa quis sem finibus dictum ut malesuada massa. Sed gravida porttitor dignissim. Curabitur molestie enim quis risus placerat convallis. Nulla tellus velit, fringilla rutrum lectus sed, ornare tempus erat. Fusce in tempus libero, eget egestas diam. Praesent nulla felis, lacinia non elit sed, ultrices tristique mi. Sed et lobortis nunc. Quisque est orci, interdum et augue nec, venenatis vestibulum mauris. In diam quam, accumsan ac posuere id, varius et neque. Donec gravida et orci quis venenatis. Pellentesque accumsan nunc in nisl volutpat auctor.
+
+Nunc vel placerat purus. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vivamus vel vulputate ante, quis dapibus diam. Donec ultricies eget lorem eu vehicula. Duis sit amet massa quis sem finibus dictum ut malesuada massa. Sed gravida porttitor dignissim. Curabitur molestie enim quis risus placerat convallis. Nulla tellus velit, fringilla rutrum lectus sed, ornare tempus erat. Fusce in tempus libero, eget egestas diam. Praesent nulla felis, lacinia non elit sed, ultrices tristique mi. Sed et lobortis nunc. Quisque est orci, interdum et augue nec, venenatis vestibulum mauris. In diam quam, accumsan ac posuere id, varius et neque. Donec gravida et orci quis venenatis. Pellentesque accumsan nunc in nisl volutpat auctor.
+
+### Heading 3
+
+Praesent dictum quam metus, id venenatis metus semper scelerisque. Sed quis nulla dignissim, tristique orci convallis, lacinia ipsum. Cras mattis velit et orci eleifend venenatis. Phasellus eu nunc vitae leo semper posuere ut in mi. Phasellus sit amet lorem et risus viverra ultrices. Aenean vel ex congue, tristique elit ut, volutpat erat. Duis fermentum, ligula quis aliquam blandit, nibh sem sagittis leo, in semper velit nisl ac ex. Suspendisse tincidunt tortor nec ligula ultrices efficitur. Nulla eget pulvinar est.
+
+```{r display-table, echo=FALSE}
+mtcars %>% 
+  mutate(mod = rownames(.)) %>% 
+  select(mod, mpg, cyl, disp, qsec) %>% 
+  head(n = 6) %>% 
+  kable
+```
+
+
