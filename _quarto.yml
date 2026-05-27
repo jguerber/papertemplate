@@ -1,0 +1,59 @@
+project:
+  type: manuscript
+  output-dir: build
+  execute-dir: project
+
+manuscript:
+  article: index.qmd
+  notebooks: []
+  meca-bundle: false
+
+tbl-cap-location: bottom
+
+# figure defaults
+out-width: "60%"
+fig-asp: 0.618
+fig-width: 6
+fig-align: "center"
+
+crossref:
+  ref-hyperlink: true
+  fig-prefix: Figure # Could be Fig.
+  custom:
+    - kind: float
+      key: supfig
+      latex-env: supfig
+      reference-prefix: "S"
+      space-before-numbering: false
+      latex-list-of-description: Supplementary Figure
+    - kind: float
+      key: suptbl
+      latex-env: suptable
+      reference-prefix: Table S
+      space-before-numbering: false
+      latex-list-of-description: Supplementary Table
+
+format:
+  wordcount-html:
+    number-depth: 1
+    linestretch: 2
+    theme: flatly
+  pdf:
+    pdf-engine: pdflatex
+    keep-tex: false # for debug only
+    toc: false
+    linestretch: 2
+    number-sections: false
+    number-depth: 2
+    fig-pos: H
+    papersize: a4
+    include-in-header:
+      - tex/setup.tex
+    notebook-links: false
+  docx:
+    toc: false
+    number-sections: false
+    reference-doc: docx/style_reference_selected.docx
+    notebook-links: false
+
+csl: ecology-letters.csl
