@@ -1,0 +1,11 @@
+---
+title: paper-template
+authors:
+  - name: Josquin Guerber
+    roles: writing
+    corresponding: true
+bibliography: references.bib
+---
+
+## Section
+This is a simple placeholder for the manuscript's main document [@knuth84].
